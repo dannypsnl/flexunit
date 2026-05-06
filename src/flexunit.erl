@@ -6,9 +6,9 @@
 
 -spec add(united_number(), united_number()) -> united_number().
 add({Units, A}, {Units, B}) ->
-  {Units, A + B};
+    {Units, A + B};
 add(A, B) when is_number(A), is_number(B) ->
-  A + B.
+    A + B.
 
 -spec mul(united_number(), united_number()) -> united_number().
 mul({Units, A}, B) when is_atom(B) ->
