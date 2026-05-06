@@ -15,3 +15,11 @@ mul_number_by_atom_test() ->
 
 mul_two_united_numbers_test() ->
     ?assertEqual({[m, m], 15}, flexunit:mul({[m], 5}, {[m], 3})).
+
+mul_two_unit_test() ->
+    ?assertEqual([m, m], flexunit:mul(m, m)).
+
+mul_a_higher_order_unit_test() ->
+    ?assertEqual({[m, m], 2}, flexunit:mul(2, [m, m])).
+mul_a_higher_order_unit2_test() ->
+    ?assertEqual({[m, m], 3}, flexunit:mul([m, m], 3)).
