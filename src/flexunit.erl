@@ -56,8 +56,8 @@ mul(A, B) -> eval(mul_(lit(A), lit(B))).
 eval({lit, U, V}) ->
     {U, V};
 eval({add, U, A, B}) ->
-    {_, X} = eval(A),
-    {_, Y} = eval(B),
+    {U, X} = eval(A),
+    {U, Y} = eval(B),
     {U, X + Y};
 eval({mul, U, A, B}) ->
     {_, X} = eval(A),
