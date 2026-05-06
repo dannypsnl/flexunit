@@ -23,3 +23,6 @@ mul_a_higher_order_unit_test() ->
     ?assertEqual({[m, m], 2}, flexunit:mul(2, [m, m])).
 mul_a_higher_order_unit2_test() ->
     ?assertEqual({[m, m], 3}, flexunit:mul([m, m], 3)).
+
+mul_a_higher_order_unit3_test() ->
+    ?assertEqual({[m, m, m], 3}, flexunit:mul([m, m], {m, 3})).
